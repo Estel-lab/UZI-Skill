@@ -18,13 +18,13 @@
 ℹ️  未设置 MX_APIKEY · 走默认 akshare/xueqiu 链（可在 .env 里配置）
 🚀 [run.py] v3.0.0 pipeline · 默认路径
 🚀 [pipeline.run] collect · NVDA
-  [pipeline] wave 1 · 0_basic · partial (0.4s)
+  [pipeline] wave 1 · 0_basic · partial (0.5s)
   [pipeline] wave 2 · 16 fetcher (max_workers=6)
+    ✓ 6_research           partial
     ✓ 4_peers              partial
     ✓ 5_chain              partial
-    ✓ 6_fund_holders       partial
-    ✓ 6_research           partial
     ✓ 8_materials          partial
+    ✓ 6_fund_holders       partial
     ✓ 11_governance        partial
     ✓ 15_events            partial
     ✓ 16_lhb               partial
@@ -32,7 +32,7 @@
     ✓ 1_financials         partial
     ✓ 10_valuation         partial
     ✓ 12_capital_flow      partial
-    ✓ 14_moat              full
+    ✓ 14_moat              partial
     ✓ 19_contests          partial
     ✓ 18_trap              partial
     ✓ 17_sentiment         full
@@ -41,16 +41,16 @@
     ✓ 3_macro              partial
     ✓ 7_industry           partial
     ✓ 9_futures            partial
-  [pipeline] collect 完成 · 57.7s
+  [pipeline] collect 完成 · 42.9s
 ✅ [pipeline.run] raw_data.json 已写 · 进入 scoring 段（v3.0 纯函数编排）
-   ⚠️ 3_macro        兜底失败 · agent 应主动 web search 补抓
-   ✓ 8_materials    via ddgs: NVIDIA (NVDA) Operating Expense Breakdown - Stock Analysis —…
-   ✓ 9_futures      via ddgs: 期弈雷达 - 期货产业链图谱：全品种上下游关系与套利口径 — 国内期货产业链图谱 - 以力导向全景图呈现五大交易所70余…
-   ✓ 15_events      via ddgs: NVIDIA 发布 2026 财年第四季度及全年财务报告 | NVIDIA 英伟达博客 — Feb 25, 2026 ·…
-   合计 · 充足 2 · 兜底成功 3 · 失败 1（共 6 维）
+   ✓ 3_macro        via ddgs: 2026年毕马威全球半导体行业展望 - kpmg.com — Oct 9, 2026 · 《2026年毕马威全球半导体行…
+   ✓ 8_materials    via ddgs: NVIDIA Corp. Financials | NVDA | Barron's — Dec 2, 2026 · NV…
+   ⚠️ 9_futures      兜底失败 · agent 应主动 web search 补抓
+   ⚠️ 15_events      兜底失败 · agent 应主动 web search 补抓
+   合计 · 充足 2 · 兜底成功 2 · 失败 2（共 6 维）
    ℹ️  Playwright skip · profile=medium · opt-in 未启用 · export UZI_PLAYWRIGHT_ENABLE=1 启用后重跑
 0it [00:00, ?it/s]                  
-  🎯 v2.7 风格识别: balanced (中性兜底) — fund 60.4→60.4 · consensus 16.7→22.4
+  🎯 v2.7 风格识别: balanced (中性兜底) — fund 60.4→60.4 · consensus 15.5→22.4
 
 ⚠️  未检测到 agent_analysis.json · 将使用脚本骨架生成 synthesis
    提示: Claude agent 应在 stage1 之后写入 .cache/NVDA/agent_analysis.json
@@ -58,38 +58,38 @@
 
 ⚖ Task 4 · 综合研判
 0it [00:00, ?it/s]                  
-  🎯 v2.7 风格识别: balanced (中性兜底) — fund 60.4→60.4 · consensus 16.7→22.4
+  🎯 v2.7 风格识别: balanced (中性兜底) — fund 60.4→60.4 · consensus 15.5→22.4
   综合评分: 45.2/100 · 谨慎 · 7 派看空
   agent_reviewed: False
 
 📄 Task 5 · 报告组装
 ✓ Self-Review · NVDA (U)
   critical=0 warning=1 info=0
-  reviewed_at=2026-12-09T12:07:58
+  reviewed_at=2026-12-10T14:57:28
 
   🟡 WARNING (1):
     [agent_analysis] agent_analysis.json 不存在（lite/CLI 直跑模式可接受）
       evidence: file not found
       fix: CLI 直跑无 agent 环境可以忽略此项；若走 Claude Code/Codex/Cursor 则 agent 必须读 panel.json + raw_data.json 后写 agent_analysis.json
 ⚠  NVDA: 1 warning 已记录，继续生成 HTML
-[ok] Report assembled: reports/NVDA_20261209/full-report.html
-  → reports/NVDA_20261209/full-report.html
-[ok] standalone report: reports/NVDA_20261209/full-report-standalone.html
+[ok] Report assembled: reports/NVDA_20261210/full-report.html
+  → reports/NVDA_20261210/full-report.html
+[ok] standalone report: reports/NVDA_20261210/full-report-standalone.html
      inlined 142 avatar refs
-     size: 669,486 bytes (653 KB)
-[ok] share-card.png: reports/NVDA_20261209/share-card.png
+     size: 666,635 bytes (651 KB)
+[ok] share-card.png: reports/NVDA_20261210/share-card.png
   ✓ 朋友圈分享卡 PNG
-[ok] war-report.png: reports/NVDA_20261209/war-report.png
+[ok] war-report.png: reports/NVDA_20261210/war-report.png
   ✓ 战报横图 PNG
 
 ✅ Stage 2 完成!
-   报告: /home/runner/work/UZI-Skill/UZI-Skill/skills/deep-analysis/scripts/reports/NVDA_20261209/full-report-standalone.html
-   大小: 699 KB
+   报告: /home/runner/work/UZI-Skill/UZI-Skill/skills/deep-analysis/scripts/reports/NVDA_20261210/full-report-standalone.html
+   大小: 695 KB
    → 走 pipeline · skip legacy stage1/stage2
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-📄 报告路径: /home/runner/work/UZI-Skill/UZI-Skill/skills/deep-analysis/scripts/reports/NVDA_20261209/full-report-standalone.html
-   大小: 699 KB
+📄 报告路径: /home/runner/work/UZI-Skill/UZI-Skill/skills/deep-analysis/scripts/reports/NVDA_20261210/full-report-standalone.html
+   大小: 695 KB
 
 💡 提示: 当前环境无法打开浏览器
    方式 1: 下载文件到本地打开
